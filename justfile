@@ -1,5 +1,4 @@
 # CI contract. Agents, the pre-push hook and `ship` all run `just check`.
-# No taste check: jcc-* client brands are exempt from design-guard.
 set shell := ["bash", "-euo", "pipefail", "-c"]
 
 check: gitleaks
